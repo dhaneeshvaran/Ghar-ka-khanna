@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu - GharKaKhana</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">🍛 GharKaKhana</div>
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">Homechefs</a>
+    <a href="#">How it works</a>
+    <a href="#">Contact</a>
+  </div>
+  <button class="cart-nav-btn" id="cartNavBtn">🛒 Cart (0)</button>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="menu-header">
+  <h1>What are you craving today?</h1>
+  <p>Fresh homestyle meals made by real homechefs · Delivered to your door</p>
+</div>
+
+<!-- SEARCH BAR -->
+<div class="search-wrap">
+  <div class="search-bar">
+    <span>🔍</span>
+    <input type="text" id="searchInput" placeholder="Search dal, tiffin, rajma..." />
+  </div>
+</div>
+
+<!-- CATEGORY FILTER -->
+<div class="cats" id="catRow">
+  <div class="cat active" data-cat="all">All dishes</div>
+  <div class="cat" data-cat="tiffin">🍱 Tiffin box</div>
+  <div class="cat" data-cat="curries">🍛 Curries</div>
+  <div class="cat" data-cat="rice">🍚 Rice dishes</div>
+  <div class="cat" data-cat="snacks">🫓 Snacks</div>
+  <div class="cat" data-cat="sweets">🍮 Sweets</div>
+</div>
+
+<!-- RESULTS COUNT -->
+<div class="results-info" id="resultsInfo">Showing all dishes</div>
+
+<!-- FOOD GRID -->
+<div class="food-grid" id="foodGrid"></div>
+<div class="empty-msg" id="emptyMsg">😔 No dishes found. Try another search!</div>
+
+<!-- CART BAR -->
+<div class="cart-bar">
+  <div class="cart-info">🛒 Cart: <span class="cart-count" id="cartCount">0 items</span> · <span id="cartTotal">₹0</span></div>
+  <button class="checkout-btn" id="checkoutBtn" disabled>Proceed to checkout →</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
